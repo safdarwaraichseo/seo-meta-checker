@@ -35,5 +35,18 @@ robots meta, word count, duplicate titles/descriptions, robots.txt rules.
 
 Only crawl sites you own or have permission to audit.
 
+## Broken Links Report
+
+`broken_links.py` reads a crawl report and lists every URL that did not return status 200, along with the page where the link was found.
+
+**Usage:**
+
+    python crawler.py https://example.com 100 crawl_report.csv
+    python broken_links.py crawl_report.csv broken_links.csv
+
+**Output columns:** broken_url, status, found_on, details
+
+It only covers internal links found during the crawl. Only use it on sites you own or have permission to audit.
+
 ## Author
 Safdar Waraich, Technical SEO. (https://www.seolyzerpro.com/)
