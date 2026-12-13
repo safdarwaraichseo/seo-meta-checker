@@ -15,5 +15,25 @@ A small Python script that checks titles, meta descriptions, H1 tags, canonicals
 3. Run: `python meta_checker.py`
 4. Open `meta_report.csv`
 
+ ## Site Crawler
+
+`crawler.py` crawls the internal pages of a website and exports SEO data to CSV.
+
+**Checks:** status code, redirects, title, meta description, H1, canonical,
+robots meta, word count, duplicate titles/descriptions, robots.txt rules.
+
+**Usage:**
+
+    python crawler.py https://example.com 100 report.csv
+
+- Stays on the same domain only
+- Respects robots.txt
+- 1-second delay between requests
+- Records which page each URL was found on (`found_on`)
+
+`python summary.py` prints a count of each issue type from the report.
+
+Only crawl sites you own or have permission to audit.
+
 ## Author
 Safdar Waraich, Technical SEO. (https://www.seolyzerpro.com/)
