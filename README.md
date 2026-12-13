@@ -27,6 +27,16 @@ A small Python script that checks titles, meta descriptions, H1 tags, canonicals
 
 `python summary.py` prints a count of each issue type from the report.
 
+## Sitemap Validator
+
+`sitemap_validator.py` reads an XML sitemap (including sitemap index files) and checks every URL for redirects, error status codes, noindex tags and canonical problems.
+
+**Usage:**
+
+    python sitemap_validator.py https://example.com/sitemap.xml 200 sitemap_report.csv
+
+Only check sitemaps of sites you own or have permission to audit.
+
 ### Broken links report
 
 `broken_links.py` lists every URL that did not return status 200, along with the page where the link was found.
