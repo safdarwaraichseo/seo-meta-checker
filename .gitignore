@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+client_secret.json
+token.json
+*_gsc.csv
+gsc_data.csv
+history/
+__pycache__/
+*.pyc
