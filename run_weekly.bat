@@ -7,8 +7,11 @@ python gsc_tracker.py snapshot sc-domain:seoboxpro.com 28
 python gsc_tracker.py snapshot sc-domain:goldenworms.com 28
 
 echo.
-echo === Compare: ===
+echo === Compare: seoboxpro.com ===
 python gsc_tracker.py compare sc-domain:seoboxpro.com
+
+echo.
+echo === Compare: goldenworms.com ===
 python gsc_tracker.py compare sc-domain:goldenworms.com
 
 echo.
