@@ -229,3 +229,5 @@ gsc_data.csv
 history/
 __pycache__/
 *.pyc
+
+*_report.csv
